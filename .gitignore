@@ -1,0 +1,21 @@
+# ==============================================================================
+# .gitignore: Prevents sensitive credentials & heavy/private files from reaching Git
+# ==============================================================================
+
+# Private credentials & environment files
+.env
+*.env
+.Renviron
+*service-account*.json
+
+# Local notes & raw/exported participant data (keep PII off public GitHub)
+*.txt
+*.csv
+data/
+
+# System & RStudio State
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+**/.DS_Store
