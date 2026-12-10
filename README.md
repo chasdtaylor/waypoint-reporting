@@ -1,0 +1,1 @@
+This repository houses the website for Muncie Waypoint Activity Reporting and code for activity analysis
